@@ -19,7 +19,9 @@ role_v2:
 ---
 # About AI in CX Enterprise
 
-Adobe CX Enterprise applications use AI in two complementary ways: **generative AI**, which you prompt directly to create content or get an answer, and **agentic AI**, which plans and carries out multi-step work on your behalf, with your oversight. The following topics broadly describe where each kind of AI is available in CX Enterprise.
+[!DNL CX Enterprise Coworker] is Adobe's agentic teammate for customer experience and marketing work: you describe a goal, and Coworker plans, executes, and validates the work across your Adobe applications, with your oversight. Coworker is built on the same two forms of AI available across CX Enterprise — **generative AI**, which you prompt directly to create content or get an answer, and **agentic AI**, which plans and carries out multi-step work — and it orchestrates the specialized Experience Platform Agents available in your licensed applications rather than replacing them. 
+
+The following topics describe where generative and agentic AI are available across CX Enterprise today, and how Coworker, AI Assistant, and Experience Platform Agents relate.
 
 ## What's covered in this section
 
@@ -48,4 +50,4 @@ AI Assistant and Experience Platform Agents prioritize privacy, security, and go
 1. Read **AI credits consumption** to understand how usage translates to cost, so you can set expectations with finance and procurement.
 1. Set up **Agentic AI monitoring** dashboard permissions for your governance team, so adoption and usage are visible from day one.
 1. Read **Generative AI content transparency** to understand what disclosures are automatically applied to AI-generated content your teams publish.
-1. Work with your Adobe Admin to complete the **Before you begin** access requirements above, then point users to [AI in CX Enterprise applications](../home.md) for hands-on guidance on AI Assistant, Agent Orchestrator, and CX Enterprise Coworker.
+1. Work with your Adobe Admin to complete the **Before you begin** access requirements above, then point users to [AI in CX Enterprise applications](../home.md) for hands-on guidance on AI Assistant, Agent Orchestrator, and CX Enterprise [Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/home).
