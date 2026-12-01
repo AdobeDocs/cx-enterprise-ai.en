@@ -19,7 +19,7 @@ role_v2:
 ---
 # About AI in CX Enterprise
 
-[!DNL CX Enterprise Coworker] is Adobe's agentic teammate for customer experience and marketing work: you describe a goal, and Coworker plans, executes, and validates the work across your Adobe applications, with your oversight. Coworker is built on the same two forms of AI available across CX Enterprise — **generative AI**, which you prompt directly to create content or get an answer, and **agentic AI**, which plans and carries out multi-step work — and it orchestrates the specialized Experience Platform Agents available in your licensed applications rather than replacing them. 
+[!DNL CX Enterprise Coworker] is Adobe's agentic teammate for customer experience and marketing work: you describe a goal, and Coworker plans, executes, and validates the work across your Adobe applications, with your oversight. Coworker's orchestration engine is an evolution of Adobe Experience Platform Agent Orchestrator, and it works alongside, rather than replaces, the specialized Experience Platform Agents already available in your licensed applications. Adobe CX Enterprise applications use AI in two complementary ways: **generative AI**, which you prompt directly to create content or get an answer, and **agentic AI**, which plans and carries out multi-step work on your behalf, with your oversight.
 
 The following topics describe where generative and agentic AI are available across CX Enterprise today, and how Coworker, AI Assistant, and Experience Platform Agents relate.
 
