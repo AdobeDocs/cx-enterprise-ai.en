@@ -68,7 +68,6 @@ To learn how to navigate the interface, read the [AI Assistant UI guide](./ai-as
 The following Experience Platform Agents are documented in this guide:
 
 - [Audience Agent](./agents/audience.md)
-- [Data Insights Agent](./agents/cja-data-insights-agent.md)
 - [Experimentation Agent](./agents/agent-experiment.md)
 - [Field Discovery Agent](./agents/field-discovery-agent.md)
 - [Journey Agent](./agents/ajo-agent.md)
