@@ -83,7 +83,6 @@ For the full list of agents, the applications each supports, and eligibility req
 
 [Adobe CX Coworker Gateway](./mcp/overview.md) is the unified Model Context Protocol (MCP) endpoint for CX Enterprise. It gives MCP-compatible clients, such as [!DNL Claude], [!DNL ChatGPT], and [!DNL Cursor], a single governed connection to the product tools your organization is entitled to use:
 
-- [Real-Time CDP tools](./mcp/rtcdp-mcp.md)
 - [Experience Platform tools](./mcp/aep-mcp.md)
 - [Journey Optimizer tools](./mcp/ajo-mcp.md)
 - [Customer Journey Analytics tools](./mcp/cja-mcp.md)
