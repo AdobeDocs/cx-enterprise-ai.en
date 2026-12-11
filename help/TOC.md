@@ -47,7 +47,6 @@ dummy: true
     - {hide-from-toc} [Install CX Coworker Gateway](./mcp/install.md)
     - {hide-from-toc} [Session context tools in CX Coworker Gateway](./mcp/context-tools.md)
   - Product tools {#mcp-product-tools}
-    - {hide-from-toc} [Real-Time CDP tools](./mcp/rtcdp-mcp.md)
     - {hide-from-toc} [Experience Platform tools](./mcp/aep-mcp.md)
     - {hide-from-toc} [Journey Optimizer tools](./mcp/ajo-mcp.md)
     - {hide-from-toc} [Customer Journey Analytics tools](./mcp/cja-mcp.md)
