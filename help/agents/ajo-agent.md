@@ -56,4 +56,4 @@ topic_v2:
 >
 >Journey Agent has been deprecated and replaced by Adobe CX Enterprise Coworker. This page is no longer maintained.
 
-To create, analyze, and optimize journeys in Adobe Journey Optimizer with natural language, see the [Coworker in Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker){target="_blank"} documentation instead.
+To create, analyze, and optimize journeys in Adobe Journey Optimizer with natural language, see the [Coworker in Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker){target="_blank"} documentation instead. For a tour of the Coworker Chat interface, see the [Coworker Chat UI guide](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
