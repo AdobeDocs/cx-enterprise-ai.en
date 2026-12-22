@@ -58,6 +58,7 @@ topic_v2:
 
 To create, analyze, and optimize journeys in Adobe Journey Optimizer with natural language, use Coworker instead. See the following pages:
 
+- [Coworker in Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker){target="_blank"}
 - [Coworker Chat overview](../coworker/chat/overview.md)
 - [Create journeys using natural language](../coworker/chat/use-cases/journeys/create-journey-from-natural-language.md)
 - [About Adobe CX Enterprise Coworker](../coworker/overview.md)
