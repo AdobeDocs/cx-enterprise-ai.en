@@ -1,6 +1,7 @@
 ---
 title: Adobe CX Coworker Gateway Overview
 description: Adobe CX Coworker Gateway is the unified MCP for Adobe CX Enterprise, giving MCP clients a single connection to supported product tools.
+hide: true
 ---
 # Adobe CX Coworker Gateway {#mcp-overview}
 
@@ -33,7 +34,6 @@ The following product tools are documented in this guide:
 
 | Product tools                  | What it exposes through the endpoint                                                                                                 | Availability | Documentation                                                                                                                                |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Real-Time CDP**              | Audiences, destinations, sources, identity namespaces, and activation health (read-only)                                             | Beta         | [Real-Time CDP tools](rtcdp-mcp.md)                                                                                                          |
 | **Experience Platform**        | Schemas, datasets, data governance, Query Service, audit events, observability metrics, and sandbox health check assessments (read-only)                    | Beta         | [Experience Platform tools](aep-mcp.md)                                                                                                      |
 | **Journey Optimizer**          | Campaigns, journeys, and channel configurations (read-only); content templates, fragments, landing pages, and inline message content (read and write)                                                                                     | Beta         | [Journey Optimizer tools](ajo-mcp.md)                                                                                                        |
 | **Customer Journey Analytics** | Data views, dimensions, metrics, reports, segments, date ranges, projects, and audiences (read and write)                            | Available    | [Customer Journey Analytics tools](cja-mcp.md)                                                                                               |

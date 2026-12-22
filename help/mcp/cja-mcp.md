@@ -1,6 +1,7 @@
 ---
 title: Customer Journey Analytics Tools in CX Coworker Gateway
 description: Learn which Adobe Customer Journey Analytics tools are available through Adobe CX Coworker Gateway.
+hide: true
 ---
 
 # Customer Journey Analytics tools in Adobe CX Coworker Gateway {#cja-mcp}
@@ -23,7 +24,7 @@ Customer Journey Analytics tools support governed analytics workflows from your 
 
 >[!IMPORTANT]
 >
->Unlike the read-only [Real-Time CDP](rtcdp-mcp.md), [Experience Platform](aep-mcp.md), and [Journey Optimizer](ajo-mcp.md) product tools, Customer Journey Analytics tools include write operations. They can create and update segments, calculated metrics, date ranges, projects, and audiences. Review and validate all MCP-initiated changes before relying on them.
+>Unlike the read-only [!DNL Real-Time CDP], [Experience Platform](aep-mcp.md), and [Journey Optimizer](ajo-mcp.md) product tools, Customer Journey Analytics tools include write operations. They can create and update segments, calculated metrics, date ranges, projects, and audiences. Review and validate all MCP-initiated changes before relying on them.
 
 ## Available tools {#mcp-tools}
 
