@@ -21,7 +21,7 @@ The following four data management agentic skills are available.
 | Skill | Description |
 |---|---|
 | **List datasets** | Use when deciding where to start a retention review. Lists your Experience Event datasets with storage size, row count, existing retention settings, and Profile enablement so you can quickly identify datasets that may be candidates for a data lake retention policy |
-| **Analyze dataset usage** | Use before deciding whether a dataset is a good candidate for a data lake retention policy. Classifies how actively a specific dataset is used based on signals such as recent ingestion, query activity, schema stability, and downstream application usage. |
+| **Analyze dataset usage** | Use before deciding whether a dataset is a good candidate for a data lake retention policy. Classifies how actively a specific dataset is used based on signals such as recent ingestion, query activity, and downstream application usage. |
 | **Analyze dataset retention** | Use before committing to a retention period. Shows a dataset's storage metrics and the age of its data, then uses that age distribution to approximate how much data a potential retention period would keep or remove. |
 | **Manage dataset retention** | Use when you're ready to act. Sets, changes, or removes a data lake retention policy on a dataset, with an impact preview and confirmation before anything changes. |
 
